@@ -1,5 +1,5 @@
-import { R as RawTheme } from "./chunks/theme.Dn151hpB.js";
-import { R as inBrowser, a8 as useUpdateHead, a9 as RouterSymbol, aa as initData, ab as dataSymbol, ac as Content, ad as ClientOnly, ae as siteDataRef, af as createRouter, ag as pathToFile, ah as createSSRApp, d as defineComponent, u as useData, v as onMounted, s as watchEffect, ai as usePrefetch, aj as useCopyCode, ak as useCodeGroups, a7 as h } from "./chunks/framework.umobRzab.js";
+import { R as RawTheme } from "./chunks/theme.UuwVaZZB.js";
+import { R as inBrowser, a8 as useUpdateHead, a9 as RouterSymbol, aa as initData, ab as dataSymbol, ac as Content, ad as ClientOnly, ae as siteDataRef, af as createRouter, ag as pathToFile, ah as createSSRApp, d as defineComponent, u as useData, v as onMounted, s as watchEffect, ai as usePrefetch, aj as useCopyCode, ak as useCodeGroups, a7 as h } from "./chunks/framework.Ffu77Gs8.js";
 function resolveThemeExtends(theme) {
   if (theme.extends) {
     const base = resolveThemeExtends(theme.extends);

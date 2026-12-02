@@ -2,8 +2,8 @@ var __defProp = Object.defineProperty;
 var __defNormalProp = (obj, key, value) => key in obj ? __defProp(obj, key, { enumerable: true, configurable: true, writable: true, value }) : obj[key] = value;
 var __publicField = (obj, key, value) => __defNormalProp(obj, typeof key !== "symbol" ? key + "" : key, value);
 import { V as __vitePreload, q as watch, am as tryOnScopeDispose, h as computed, an as toValue, ao as toArray, ap as unrefElement, aq as notNullish, G as shallowRef, d as defineComponent, ar as computedAsync, p as ref, as as useSessionStorage, at as useLocalStorage, s as watchEffect, au as watchDebounced, v as onMounted, P as nextTick, O as onKeyStroke, av as useRouter, aw as useEventListener, W as useScrollLock, R as inBrowser, $ as onBeforeUnmount, o as openBlock, b as createBlock, j as createBaseVNode, a0 as withModifiers, k as unref, a3 as withDirectives, a4 as vModelText, ax as isRef, c as createElementBlock, n as normalizeClass, e as createCommentVNode, B as renderList, F as Fragment, a as createTextVNode, t as toDisplayString, a2 as Teleport, ay as markRaw, az as createApp, ab as dataSymbol, ag as pathToFile, aA as escapeRegExp, _ as _export_sfc } from "./framework.Ffu77Gs8.js";
-import { u as useData, c as createSearchTranslate } from "./theme.CkwfmI8_.js";
-const localSearchIndex = { "root": () => __vitePreload(() => import("./@localSearchIndexroot.CKDY7-zU.js"), true ? [] : void 0) };
+import { u as useData, c as createSearchTranslate } from "./theme.UuwVaZZB.js";
+const localSearchIndex = { "root": () => __vitePreload(() => import("./@localSearchIndexroot._sGO8uPD.js"), true ? [] : void 0) };
 /*!
 * tabbable 6.4.0
 * @license MIT, https://github.com/focus-trap/tabbable/blob/master/LICENSE
